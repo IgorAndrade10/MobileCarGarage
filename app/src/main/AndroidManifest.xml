@@ -20,8 +20,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication">
         <meta-data
-            android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyCCl22iisXUGvNAlHDX3s7tjC2ZC3hinv8" />
+            android:name="com.google.android.geo.API_KEY"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
